@@ -1,0 +1,8 @@
+{
+  "name": "GeminiTok",
+  "description": "A short-form AI video platform where you can discover, interact with, and generate stunning AI-powered videos using Gemini Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
